@@ -13,6 +13,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const databasePath = path.resolve(__dirname, "..", "..", "database");
+fs.mkdirSync(databasePath, { recursive: true });
 
 const AFK_GROUPS_FILE = "afk-groups";
 const ANTI_LINK_GROUPS_FILE = "anti-link-groups";
